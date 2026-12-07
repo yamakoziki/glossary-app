@@ -7,3 +7,4 @@ package-lock.json
 
 # Claude Code設定ファイル
 .claude/settings.local.json
+.claude/
